@@ -1,0 +1,22 @@
+Order_ID,Customer_Name,Restaurant,Order_Amount,Order_Date,City
+1001,Rahul Sharma,Dominos,550.0,2024-01-15,Bangalore
+1002,Priya Singh,Mcdonald'S,420.0,2024-02-10,Mumbai
+1003,Amit Kumar,Kfc,650.0,2024-03-05,Delhi
+1004,Neha Reddy,Pizza Hut,523.1578947368421,2024-04-12,Hyderabad
+1005,Rohan Patel,Burger King,523.1578947368421,2024-05-10,Pune
+1007,Sneha Das,Wow Momo,390.0,2024-07-20,Unknown
+1008,Arjun Nair,Behrouz Biryani,720.0,2024-08-18,Kochi
+1009,Pooja Verma,Faasos,510.0,2024-09-01,Kolkata
+1010,Vikas Yadav,Dominos,580.0,2024-10-14,Delhi
+1012,Deepak Singh,Mcdonald'S,430.0,2024-11-21,Bangalore
+1013,Kriti Sharma,Burger King,470.0,2024-12-11,Unknown
+1014,Mohit Gupta,Pizza Hut,610.0,2024-01-25,Chennai
+1015,Ritika Rao,Subway,540.0,2024-02-28,Hyderabad
+1016,Priya Singh,Mcdonald'S,420.0,2024-02-10,Mumbai
+1017,Amit Kumar,Kfc,523.1578947368421,2024-03-05,Delhi
+1019,Rohan Patel,Burger King,590.0,2024-05-10,Pune
+1020,Karan Joshi,Subway,480.0,2024-06-15,Ahmedabad
+1021,Sneha Das,Wow Momo,390.0,2024-07-20,Unknown
+1022,Arjun Nair,Behrouz Biryani,523.1578947368421,2024-08-18,Kochi
+1023,Pooja Verma,Faasos,510.0,2024-09-01,Kolkata
+1024,Vikas Yadav,Dominos,580.0,2024-10-14,Delhi
